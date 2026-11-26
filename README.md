@@ -62,3 +62,15 @@ See [WIRING.md](WIRING.md) and [wiring.svg](wiring.svg). Fan speed and damper po
 
 ## GitHub
 Create a repository, upload the source, README, wiring reference and your own project photos. Exclude `.venv`, personal logs, and `__pycache__`. Add photos and measured test results after acceptance testing. No repository has been published by this package.
+
+
+
+## Project Demonstrations
+
+Watch the system operate in real time:
+
+- [Full System Demonstration]((https://youtube.com/shorts/tilnjQ5o3qY?feature=share))
+- [Automatic Lighting](https://youtube.com/shorts/ASgoHSvsO4Q?feature=share)
+- [Ventilation and Damper Control] (https://youtube.com/shorts/jFOuxmyJkxw?feature=share)
+- [Alarm Detection and Acknowledgment](https://youtube.com/shorts/1oRGBJlvLOw?feature=share)
+- [Live Dashboard and Manual Controls](https://youtube.com/shorts/5Gi2GDq1d-s?feature=share))
